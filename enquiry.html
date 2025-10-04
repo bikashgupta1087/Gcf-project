@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enquiry Form - Your Company</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+       background: rgba(48, 11, 232, 0.7);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #f39c12;
+    }
+
+    
+    .enquiry-section {
+      max-width: 800px;
+      margin: 80px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .enquiry-section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 32px;
+      color: #333;
+    }
+
+    form {
+      display: grid;
+      gap: 20px;
+    }
+
+    form input, form textarea {
+      padding: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      width: 100%;
+      transition: border 0.3s;
+    }
+
+    form input:focus, form textarea:focus {
+      border-color: #f39c12;
+      outline: none;
+    }
+
+    form button {
+      padding: 15px;
+      background: #f39c12;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    form button:hover {
+      background: #d35400;
+    }
+
+    footer {
+      background: #7c7272;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+ 
+  <header class="site-header" 
+    <div class="container topbar">
+      <div class="left" style="display:flex;align-items:center;gap:12px">
+        <img src="gupta.png" alt="Logo" class="logo" style="height:100px;width:auto">
+        <div class="brand" style="font-weight:700; font-size:35px; font-family:'Times New Roman', Times, serif;">Gupta's Construction</div>
+      </div>
+  
+  <nav>
+    <div class="logo"></div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="amenities.html">Amenities</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="enquiry.html">Enquiry</a></li>
+    </ul>
+  </nav>
+
+ 
+  <section class="enquiry-section">
+    <h2>Get in Touch</h2>
+    <form action="#" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <textarea name="message" rows="6" placeholder="Your Message"></textarea>
+      <button type="submit">Submit Enquiry</button>
+    </form>
+  </section>
+
+ 
+  <footer>
+    <p>© 2025 Gupta's Construction| All Rights Reserved</p>
+  </footer>
+</body>
+</html>
